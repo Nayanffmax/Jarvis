@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="JARVIS — your personal command center.">
+  <title>JARVIS | Personal Command Center</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark"><span></span></div><div><div class="brand-name">JARVIS</div><div class="brand-sub">PERSONAL COMMAND SYSTEM</div></div></div>
+      <div class="status"><i></i> LOCAL SYSTEM ONLINE</div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">YOUR SYSTEM. YOUR RULES.</div>
+      <h1>What shall we<br><em>work on?</em></h1>
+      <p class="hero-copy">Your personal assistant prototype. Give a command, manage your work, and build new capabilities over time.</p>
+      <div class="orb-wrap"><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div><div class="orb"><div class="orb-core"></div></div><div class="orb-label">J<span>A</span>RVIS CORE</div></div>
+    </section>
+
+    <section class="command-panel panel">
+      <div class="panel-heading"><div><div class="eyebrow">COMMAND INTERFACE</div><h2>Talk to JARVIS</h2></div><span class="live-dot">READY</span></div>
+      <div class="command-row">
+        <input id="commandInput" type="text" autocomplete="off" placeholder="Try “add task finish my project”…">
+        <button id="sendBtn" class="send-btn" aria-label="Send command">↑</button>
+      </div>
+      <div class="command-actions"><button id="micBtn" class="ghost-btn">◉ &nbsp; Voice input</button><button id="helpBtn" class="ghost-btn">⌘ &nbsp; Commands</button></div>
+      <div id="response" class="response" aria-live="polite">Systems ready. Enter a command or use voice input.</div>
+      <div id="actionArea"></div>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat panel"><div class="stat-label">OPEN TASKS</div><div id="taskCount" class="stat-value">0</div><div class="stat-foot">Your current workload</div></div>
+      <div class="stat panel"><div class="stat-label">SAVED NOTES</div><div id="noteCount" class="stat-value">0</div><div class="stat-foot">Stored on this device</div></div>
+      <div class="stat panel"><div class="stat-label">CLIENTS</div><div id="clientCount" class="stat-value">0</div><div class="stat-foot">Business contacts</div></div>
+    </section>
+
+    <section class="workspace">
+      <div class="section-head"><div><div class="eyebrow">WORKSPACE</div><h2>Operations</h2></div><span class="muted">SAVED LOCALLY</span></div>
+      <div class="tabs"><button class="tab active" data-tab="tasks">Tasks</button><button class="tab" data-tab="notes">Notes</button><button class="tab" data-tab="clients">Clients</button></div>
+      <div id="workspaceContent" class="panel workspace-panel"></div>
+    </section>
+
+    <footer><span>JARVIS // BUILD 0.1</span><span>Designed to grow. Built to be yours.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
